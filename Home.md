@@ -7,8 +7,10 @@ we have defined 3 phases:
 1. **Static infos:**
 Creation of a static list that contains: name, status, link to project, link to "how partecipate", link to explorer, link to exchange
 
-2. **Add Exchange info**
+2. **Add sorting and other features**
 
-3. **Dynamic list:**
+3. **Add Exchange info**
+
+4. **Dynamic list:**
 Creation of a dynamic list that contains: name, status, link to project, link to "how partecipate", link to explorer, link to exchange
 
