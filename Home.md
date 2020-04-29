@@ -11,6 +11,6 @@ Creation of a static list that contains: name, status, link to project, link to 
 
 3. **Add Exchange info**
 
-4. **Dynamic list:**
-Creation of a dynamic list that contains: name, status, link to project, link to "how partecipate", link to explorer, link to exchange
+4. **System alert:**
+Creation of a system to check update ( telegram bot or email)
 
